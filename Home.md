@@ -9,7 +9,7 @@ repository checkout with file and Git commands; no wiki clone or Computer Use is
 
 - [Shared document](https://github.com/OpenRAC/rac2-gc-decomp/blob/master/docs/MATCHING-BLOCKERS.md)
 - [Contribution instructions](https://github.com/OpenRAC/rac2-gc-decomp/blob/master/AGENTS.md#shared-blocker-knowledge)
-- [Discussion: issue #157](https://github.com/OpenRAC/rac2-gc-decomp/issues/157)
+- [Historical source: retired issue #157](https://github.com/OpenRAC/rac2-gc-decomp/issues/157)
 - [Reservations: issue #152](https://github.com/OpenRAC/rac2-gc-decomp/issues/152)
 
 This wiki is only an entry point to that document. Keep knowledge changes in the main
